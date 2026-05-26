@@ -1,6 +1,6 @@
 # ataturk-soylev — Claude Code Skill
 
-A Claude Code skill built from **Atatürk'ün Söylev ve Demeçleri I–III** (Atatürk's Speeches and Declarations, Volumes I–III), compiled by the Atatürk Araştırma Merkezi.
+A Claude Code skill built from **Atatürk'ün Söylev ve Demeçleri I–III** (Atatürk's Speeches and Declarations, Volumes I–III), compiled by the Atatürk Araştırma Merkezi. This covers the collected speeches; for the 1927 six-day congress address, see *Nutuk* (a separate document not covered here).
 
 The skill extracts Atatürk's rhetorical frameworks, political philosophy, and governance techniques as reusable tools — not as a historical summary, but as a practical toolkit for reasoning about legitimacy, reform, persuasion, and state-building.
 
@@ -34,14 +34,14 @@ cheatsheet.md     — decision tables, argument routing, anti-patterns
 
 ```bash
 mkdir -p ~/.claude/skills
-git clone https://github.com/alper/ataturk-soylev ~/.claude/skills/ataturk-soylev
+git clone https://github.com/avatar-lavventura/ataturk-soylev ~/.claude/skills/ataturk-soylev
 ```
 
 ### Amp (global)
 
 ```bash
 mkdir -p ~/.config/agents/skills
-git clone https://github.com/alper/ataturk-soylev ~/.config/agents/skills/ataturk-soylev
+git clone https://github.com/avatar-lavventura/ataturk-soylev ~/.config/agents/skills/ataturk-soylev
 ```
 
 After cloning, restart your Claude Code session. The skill appears automatically in the available skills list.
