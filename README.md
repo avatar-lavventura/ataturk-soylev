@@ -1,6 +1,6 @@
 # ataturk-soylev — Claude Code Skill
 
-A Claude Code skill built from **Atatürk'ün Söylev ve Demeçleri I–III** (Atatürk's Speeches and Declarations, Volumes I–III), compiled by the Atatürk Araştırma Merkezi. This covers the collected speeches; for the 1927 six-day congress address, see *Nutuk* (a separate document not covered here).
+A Claude Code skill built from **Atatürk'ün Söylev ve Demeçleri I–III** (Atatürk's Speeches and Declarations, Volumes I–III), compiled by the Atatürk Araştırma Merkezi. Not to be confused with *Nutuk* — see the note in Source Material below.
 
 The skill extracts Atatürk's rhetorical frameworks, political philosophy, and governance techniques as reusable tools — not as a historical summary, but as a practical toolkit for reasoning about legitimacy, reform, persuasion, and state-building.
 
@@ -144,7 +144,7 @@ Volume I: TBMM and CHP Congress speeches (1919–1938)
 Volume II: Public addresses (1906–1938)
 Volume III: Press statements and diplomatic declarations (1918–1937)
 
-> Note: This skill does not cover *Nutuk* (the 1927 six-day speech to the CHP Congress), which is a separate document and would warrant its own skill.
+> **Söylev ve Demeçleri vs. Nutuk:** "Söylev" (speech) is a common Turkish word and appears in both titles, but these are different documents. *Söylev ve Demeçleri I–III* is a three-volume compilation of hundreds of shorter speeches, declarations, and press statements from 1906–1938. *Nutuk* (also known as "Söylev") is a single 36-hour address delivered to the CHP Congress in 1927, published as a standalone book of roughly 600 pages. This skill covers the three-volume collection only. Nutuk would warrant its own skill.
 
 ---
 
